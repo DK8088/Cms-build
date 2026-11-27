@@ -5,7 +5,7 @@ import bcrypt from "bcryptjs";
 
 import { authConfig } from "@/auth.config";
 import { connectDB } from "@/app/lib/mongodb";
-import User from "@/app/models/user";
+import User from "@/app/models/UserModel";
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
   ...authConfig,
