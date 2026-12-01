@@ -40,6 +40,7 @@ const PageSchema = new Schema (
         widgets: {
             type: [WidgetSchema],
             default: [],
+            select: false,
         },
     },
     {
